@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Playtest — rychlé herní ovládání",
+    "description": "Posílá časované klávesové a myší makro do běžící macOS aplikace nebo hry jedním voláním DSH. Aktivuje a ověří cílovou aplikaci a pořídí screenshoty pro vizuální kontrolu."
+  }
+}

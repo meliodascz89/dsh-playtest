@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="36" height="36" role="img" aria-label="Playtest">
+  <path d="M8.5 11.5h19c2.3 0 4.1 1.8 4.4 4l.9 8.3c.3 2.3-2.6 3.6-4.2 1.8l-2.9-3.1H10.3l-2.9 3.1c-1.6 1.8-4.5.5-4.2-1.8l.9-8.3c.3-2.2 2.1-4 4.4-4z" fill="#0f172a" fill-opacity=".18" stroke="#38bdf8" stroke-width="1.8" stroke-linejoin="round"/>
+  <g stroke="#7dd3fc" stroke-width="1.8" stroke-linecap="round" fill="none">
+    <path d="M10.5 16.2v5.6M7.7 19h5.6"/>
+  </g>
+  <circle cx="22.5" cy="16.8" r="1.8" fill="#f8fafc"/>
+  <circle cx="26.8" cy="21.2" r="1.8" fill="#f97316"/>
+  <circle cx="26.8" cy="16.8" r="1.8" fill="#f97316"/>
+  <circle cx="22.5" cy="21.2" r="1.8" fill="#f8fafc"/>
+</svg>

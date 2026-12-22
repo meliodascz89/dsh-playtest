@@ -1,0 +1,56 @@
+{
+  "name": "dsh-playtest",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "index.js",
+  "description": "macOS playtest control for DeepSeek Harness agents: timed keyboard and mouse macros, target activation and screenshots.",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "locale/*.json",
+    "icon.svg",
+    "cordis.patch.yml",
+    "README.md",
+    "README.cs.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22",
+    "dsh": "^0.3.0-rc.4"
+  },
+  "license": "MIT",
+  "author": "Michal Ožuch",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "playtest",
+    "game-testing",
+    "computer-use",
+    "macos",
+    "automation"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/meliodascz89/dsh-playtest.git"
+  },
+  "homepage": "https://github.com/meliodascz89/dsh-playtest#readme",
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

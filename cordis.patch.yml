@@ -1,0 +1,4 @@
+# One host row: playtest_status, playtest_macro and playtest_screenshot.
+- insert:
+    - id: playtest
+      name: 'dsh-playtest'

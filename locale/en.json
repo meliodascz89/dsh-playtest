@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Playtest — fast game input",
+    "description": "Sends timed keyboard and mouse macros to a running macOS app or game from one DSH call. Activates and verifies the target app, and captures screenshots for visual checks."
+  }
+}
