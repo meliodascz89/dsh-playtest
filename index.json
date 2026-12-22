@@ -1,0 +1,76 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Playtest",
+    "cs": "Playtest"
+  },
+  "description": {
+    "en": "Fast, timed macOS keyboard and mouse macros for game playtests from DeepSeek Harness agents.",
+    "cs": "Rychlé časované klávesové a myší makro na herní playtesty z agentů DeepSeek Harness."
+  },
+  "metadata": {
+    "categories": {
+      "game": {
+        "title": {
+          "en": "Game development & testing",
+          "cs": "Vývoj a testování her"
+        }
+      }
+    },
+    "labels": {
+      "git": {
+        "title": {
+          "en": "Git install",
+          "cs": "Instalace z Gitu"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-playtest",
+      "title": {
+        "en": "Playtest — fast game input",
+        "cs": "Playtest — rychlé herní ovládání"
+      },
+      "description": {
+        "en": "Sends timed keyboard and mouse macros to a running macOS app or game from one DSH call. Activates and verifies the target app, and captures screenshots for visual checks.",
+        "cs": "Posílá časované klávesové a myší makro do běžící macOS aplikace nebo hry jedním voláním DSH. Aktivuje a ověří cílovou aplikaci a pořídí screenshoty pro vizuální kontrolu."
+      },
+      "author": "Michal Ožuch",
+      "homepage": "https://github.com/meliodascz89/dsh-playtest",
+      "repository": {
+        "url": "https://github.com/meliodascz89/dsh-playtest"
+      },
+      "icon": "./icon.svg",
+      "metadata": {
+        "category": "game",
+        "labels": [
+          "git"
+        ],
+        "keywords": [
+          "deepseek-harness",
+          "dsh",
+          "game-testing",
+          "automation",
+          "macos",
+          "input"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797944738,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/meliodascz89/dsh-playtest",
+            "commit": "f5a29f57540156a2e38c04c6be96a5536274406d"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.4"
+          }
+        }
+      ]
+    }
+  ]
+}

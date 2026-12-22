@@ -21,6 +21,8 @@ The plugin only supports macOS. It is a host bundle with no UI, no network acces
 
 After installation, `playtest_status`, `playtest_macro` and `playtest_screenshot` are available to agents in new and existing sessions.
 
+Plugin-market index: <https://meliodascz89.github.io/dsh-playtest/index.json>
+
 ## Tools
 
 ### `playtest_status`

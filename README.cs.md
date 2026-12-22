@@ -21,6 +21,8 @@ Plugin podporuje jen macOS. Je to host bundle bez UI, bez sítě a bez externíc
 
 Po instalaci mají agenti v nových i stávajících sezeních k dispozici nástroje `playtest_status`, `playtest_macro` a `playtest_screenshot`.
 
+Plugin-market index: <https://meliodascz89.github.io/dsh-playtest/index.json>
+
 ## Nástroje
 
 ### `playtest_status`
