@@ -59,6 +59,18 @@
       },
       "versions": [
         {
+          "version": "0.1.1",
+          "publishTimestamp": 1797944919,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/meliodascz89/dsh-playtest",
+            "commit": "0549a9b2a24897014ed7ae0742918af461c4a61c"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.4"
+          }
+        },
+        {
           "version": "0.1.0",
           "publishTimestamp": 1797944738,
           "source": {
