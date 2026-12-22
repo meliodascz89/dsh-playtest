@@ -8,7 +8,7 @@ test('key names resolve to macOS virtual key codes including modifiers', () => {
   assert.equal(resolveKeyCode(' W '), 13);
   assert.equal(resolveKeyCode('escape'), 53);
   assert.equal(resolveKeyCode('leftshift'), 56);
-  assert.equal(resolveKeyCode('code' in {} ? 'x' : 'space'), 49);
+  assert.equal(resolveKeyCode('space'), 49);
   assert.equal(resolveKeyCode(13), 13);
   assert.throws(() => resolveKeyCode('not-a-key'), /unknown key/);
   assert.throws(() => resolveKeyCode(999), /integer from 0 to 127/);

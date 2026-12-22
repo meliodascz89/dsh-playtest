@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.1.1] — 2026-12-22
+
+- Cleaner app-not-running error (no temporary script path, only regular GUI apps listed).
+- Tidier key-map unit test.
+
 ## [0.1.0] — 2026-12-22
 
 - Initial public release: `playtest_status`, `playtest_macro`, `playtest_screenshot`.
